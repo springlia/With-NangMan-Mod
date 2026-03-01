@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "with-nangman-mod",
+	"version": "${version}",
+	"name": "with nangman mod",
+	"description": "minecraft with nangman by lia",
+	"authors": [
+		"lia!"
+	],
+	"contact": {
+		"homepage": "https://lia.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/with-nangman-mod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"lia.withnangman.WithNangmanMod"
+		],
+		"fabric-datagen": [
+			"lia.withnangman.WithNangmanModDataGenerator"
+		],
+		"client": [
+			"lia.withnangman.WithNangManClient"
+		]
+	},
+	"mixins": [
+		"with-nangman-mod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.10",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
